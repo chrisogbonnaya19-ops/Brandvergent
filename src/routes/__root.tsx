@@ -77,27 +77,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "BrandVergent — Premium Brand, Product & Growth Studio" },
+      { title: "Viktor Oddy — Creative Design Studio" },
       {
         name: "description",
-        content:
-          "BrandVergent is a premium technology studio crafting distinctive brands, refined digital products, and marketing experiences for ambitious teams worldwide.",
+        content: "The creative studio of Viktor Oddy. Bold design for teams building the next wave.",
       },
-      { name: "author", content: "BrandVergent" },
-      { name: "theme-color", content: "#0A2540" },
-      { property: "og:site_name", content: "BrandVergent" },
+      { name: "theme-color", content: "#ffffff" },
+      { property: "og:site_name", content: "Viktor Oddy" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      {
-        rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap",
-      },
     ],
   }),
   shellComponent: RootShell,
