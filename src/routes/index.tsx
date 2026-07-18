@@ -4,6 +4,7 @@ import { Nav } from "@/components/Nav";
 import { Hero } from "@/components/Hero";
 import { Services } from "@/components/Services";
 import { Work } from "@/components/Work";
+import { Certificates } from "@/components/Certificates";
 import { Process } from "@/components/Process";
 import { About } from "@/components/About";
 import { Testimonials } from "@/components/Testimonials";
