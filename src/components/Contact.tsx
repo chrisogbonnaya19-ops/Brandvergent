@@ -48,8 +48,8 @@ export function Contact() {
                   <div className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
                     Email
                   </div>
-                  <a href="mailto:hello@brandvergent.com" className="mt-1 block font-medium">
-                    hello@brandvergent.com
+                  <a href="mailto:chrisogbonnaya26@gmail.com" className="mt-1 block font-medium break-all">
+                    chrisogbonnaya26@gmail.com
                   </a>
                 </div>
               </div>
@@ -61,11 +61,11 @@ export function Contact() {
                 </span>
                 <div className="min-w-0">
                   <div className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
-                    Studio
+                    Location
                   </div>
-                  <div className="mt-1 font-medium">Remote-first · Global</div>
+                  <div className="mt-1 font-medium">316 Murtala Muhammed Way</div>
                   <div className="text-sm text-muted-foreground">
-                    Lagos · London · New York
+                    Available for remote & on-site work
                   </div>
                 </div>
               </div>
@@ -73,7 +73,7 @@ export function Contact() {
             <div className="rounded-3xl bg-primary p-6 text-primary-foreground shadow-elegant">
               <div className="font-display text-xl">Available for Q3 engagements</div>
               <p className="mt-2 text-sm text-primary-foreground/70">
-                We take on a limited number of partnerships each quarter to protect our
+                I take on a limited number of partnerships each quarter to protect the
                 standard of craft.
               </p>
             </div>
@@ -84,15 +84,16 @@ export function Contact() {
               onSubmit={onSubmit}
               className="grid grid-cols-1 gap-4 rounded-3xl border border-border bg-card p-6 sm:p-8 md:grid-cols-2"
             >
-              <Field label="Full name" name="name" placeholder="Ada Lovelace" />
+              <Field label="Full name" name="name" placeholder="Your full name" />
               <Field
                 label="Email"
                 name="email"
                 type="email"
                 placeholder="you@company.com"
               />
-              <Field label="Company" name="company" placeholder="BrandVergent" />
-              <Field label="Budget range" name="budget" placeholder="$15k – $50k" />
+              <div className="md:col-span-2">
+                <Field label="Company / Project" name="company" placeholder="Company or project name" />
+              </div>
               <div className="md:col-span-2">
                 <label className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
                   Project details

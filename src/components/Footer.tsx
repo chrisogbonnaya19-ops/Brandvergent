@@ -17,14 +17,14 @@ export function Footer() {
             links={[
               { href: "#services", label: "Services" },
               { href: "#work", label: "Work" },
-              { href: "#process", label: "Process" },
+              { href: "#certificates", label: "Certificates" },
               { href: "#about", label: "About" },
             ]}
           />
           <FooterCol
             title="Contact"
             links={[
-              { href: "mailto:hello@brandvergent.com", label: "hello@brandvergent.com" },
+              { href: "mailto:chrisogbonnaya26@gmail.com", label: "chrisogbonnaya26@gmail.com" },
               { href: "#contact", label: "Start a project" },
             ]}
           />

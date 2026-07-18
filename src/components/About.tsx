@@ -1,5 +1,5 @@
 import { Reveal } from "./Reveal";
-import textureImg from "@/assets/texture.jpg";
+import profileAsset from "@/assets/profile.png.asset.json";
 
 export function About() {
   return (
@@ -8,10 +8,10 @@ export function About() {
         <Reveal>
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-elegant">
             <img
-              src={textureImg}
-              alt="BrandVergent studio texture"
+              src={profileAsset.url}
+              alt="Ogbonnaya Onyekachi Chris"
               width={1600}
-              height={900}
+              height={2000}
               loading="lazy"
               className="h-full w-full object-cover"
             />
@@ -21,7 +21,7 @@ export function About() {
                 Craft is the strategy.
               </div>
               <div className="mt-2 text-sm text-white/70">
-                A studio built around obsession, restraint, and results.
+                Obsession, restraint, and results — from first sketch to shipped code.
               </div>
             </div>
           </div>
@@ -29,35 +29,35 @@ export function About() {
         <div>
           <Reveal>
             <span className="text-xs font-medium uppercase tracking-[0.25em] text-gold">
-              About BrandVergent
+              About me
             </span>
           </Reveal>
           <Reveal delay={80}>
             <h2 className="mt-4 font-display text-4xl leading-tight tracking-tight sm:text-5xl">
-              Where brand, product, and
+              Where design, product, and
               <span className="text-gradient"> engineering converge.</span>
             </h2>
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-6 text-lg text-muted-foreground">
-              We are a small, senior team of strategists, designers, and engineers who
-              partner with founders and leadership teams to build ventures that stand
-              out and stand up over time.
+              I'm Ogbonnaya Onyekachi Chris — a designer and full-stack developer
+              partnering with founders and teams to ship digital products that stand out
+              and stand up over time.
             </p>
           </Reveal>
           <Reveal delay={240}>
             <p className="mt-4 text-base text-muted-foreground">
-              From seed-stage rebrands to enterprise product launches, our work is
-              defined by rigor, restraint, and a devotion to the details others skip.
+              Formally trained in UI/UX, Web Design, and Frontend Development, I bring
+              rigor, restraint, and devotion to the details other people skip.
             </p>
           </Reveal>
           <Reveal delay={320}>
             <div className="mt-10 grid grid-cols-2 gap-6">
               {[
-                { k: "Senior-only", v: "No juniors, no handoffs." },
-                { k: "Global", v: "Clients across 14 countries." },
-                { k: "Full-stack", v: "Brand → product → growth." },
-                { k: "Long-term", v: "Partnerships, not projects." },
+                { k: "End-to-end", v: "Design through deployment." },
+                { k: "Certified", v: "Trained by Flip to Tech · FCMB." },
+                { k: "Full-stack", v: "Brand · UI · frontend · backend." },
+                { k: "Long-term", v: "Partnerships, not just projects." },
               ].map((it) => (
                 <div key={it.k} className="border-l-2 border-gold pl-4">
                   <div className="font-display text-base font-semibold">{it.k}</div>
