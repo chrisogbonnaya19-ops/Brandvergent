@@ -44,12 +44,12 @@ export function Contact() {
                 <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-primary/5 text-primary">
                   <Mail className="h-5 w-5" />
                 </span>
-                <div className="min-w-0">
+                <div class-name="min-w-0" className="min-w-0">
                   <div className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
                     Email
                   </div>
-                  <a href="mailto:hello@brandvergent.com" className="mt-1 block font-medium">
-                    hello@brandvergent.com
+                  <a href="mailto:chrisogbonnaya26@gmail.com" className="mt-1 block font-medium break-all">
+                    chrisogbonnaya26@gmail.com
                   </a>
                 </div>
               </div>
@@ -61,11 +61,11 @@ export function Contact() {
                 </span>
                 <div className="min-w-0">
                   <div className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
-                    Studio
+                    Location
                   </div>
-                  <div className="mt-1 font-medium">Remote-first · Global</div>
+                  <div className="mt-1 font-medium">316 Murtala Muhammed Way</div>
                   <div className="text-sm text-muted-foreground">
-                    Lagos · London · New York
+                    Available for remote & on-site work
                   </div>
                 </div>
               </div>
