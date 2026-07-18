@@ -1,43 +1,36 @@
 import { Reveal } from "./Reveal";
-import {
-  Palette,
-  Code2,
-  Megaphone,
-  LineChart,
-  Layers,
-  Sparkles,
-} from "lucide-react";
+import { Palette, Code2, Server, Layers, Sparkles, PenTool } from "lucide-react";
 
 const services = [
   {
+    icon: Layers,
+    title: "UI / UX Design",
+    desc: "Research-driven interfaces that feel effortless — wireframes, prototypes, and polished design systems.",
+  },
+  {
     icon: Palette,
-    title: "Brand Identity",
-    desc: "Naming, visual systems, and strategy that give your company a distinctive, lasting presence.",
+    title: "Web Design",
+    desc: "Editorial, conversion-focused layouts crafted in Figma and translated pixel-perfect to code.",
   },
   {
     icon: Code2,
-    title: "Web & Product",
-    desc: "Refined marketing sites and full-stack products built for scale, performance, and craft.",
+    title: "Frontend Development",
+    desc: "Fast, accessible React & TypeScript builds with refined motion, responsiveness, and craft.",
   },
   {
-    icon: Layers,
-    title: "UI / UX Design",
-    desc: "Interfaces that feel effortless — grounded in research, elevated by taste.",
-  },
-  {
-    icon: Megaphone,
-    title: "Digital Marketing",
-    desc: "Campaigns, content, and paid strategies engineered to move numbers, not vanity metrics.",
-  },
-  {
-    icon: LineChart,
-    title: "Growth Strategy",
-    desc: "Positioning, analytics, and roadmapping to compound momentum across every channel.",
+    icon: Server,
+    title: "Backend Development",
+    desc: "APIs, databases, and auth architected for scale — Node, Postgres, and modern serverless stacks.",
   },
   {
     icon: Sparkles,
-    title: "Motion & 3D",
-    desc: "Cinematic motion design and interactive 3D that transforms attention into memory.",
+    title: "Branding",
+    desc: "Logos, visual systems, and brand guidelines that give companies a distinctive, lasting presence.",
+  },
+  {
+    icon: PenTool,
+    title: "Graphic Design",
+    desc: "Print, social, and marketing collateral engineered to communicate clearly and look unmistakable.",
   },
 ];
 
@@ -48,15 +41,15 @@ export function Services() {
         <Reveal>
           <div className="max-w-2xl">
             <span className="text-xs font-medium uppercase tracking-[0.25em] text-gold">
-              What we do
+              What I do
             </span>
             <h2 className="mt-4 font-display text-4xl leading-tight tracking-tight sm:text-5xl">
-              A full-stack studio for
-              <span className="text-gradient"> ambitious brands.</span>
+              A full-stack studio of
+              <span className="text-gradient"> one.</span>
             </h2>
             <p className="mt-5 text-lg text-muted-foreground">
-              Six disciplines. One point of convergence. We handle the entire arc —
-              from brand strategy to shipped product — under one roof.
+              Six disciplines, one point of convergence. From first sketch to shipped
+              product, every layer is handled with the same standard of craft.
             </p>
           </div>
         </Reveal>
