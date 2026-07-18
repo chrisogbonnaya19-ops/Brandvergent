@@ -43,6 +43,7 @@ function Index() {
         <Hero />
         <Services />
         <Work />
+        <Certificates />
         <Process />
         <About />
         <Testimonials />
