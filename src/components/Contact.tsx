@@ -44,7 +44,7 @@ export function Contact() {
                 <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-primary/5 text-primary">
                   <Mail className="h-5 w-5" />
                 </span>
-                <div class-name="min-w-0" className="min-w-0">
+                <div className="min-w-0">
                   <div className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
                     Email
                   </div>
