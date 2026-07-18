@@ -3,18 +3,18 @@ import { Quote } from "lucide-react";
 
 const items = [
   {
-    q: "BrandVergent didn't just redesign our product — they redefined how the market sees us. The convergence of strategy and craft is unmatched.",
-    a: "Amelia Osei",
+    q: "Chris didn't just redesign our product — he redefined how the market sees us. The convergence of strategy and craft is unmatched.",
+    a: "Chinaza Okafor",
     r: "CEO, Northline Capital",
   },
   {
-    q: "Every deliverable felt considered. Every interaction, intentional. It's the studio partnership I'll recommend for the next decade.",
-    a: "Marcus Bianchi",
+    q: "Every deliverable felt considered. Every interaction, intentional. It's the design partnership I'll recommend for the next decade.",
+    a: "Ikenna Nwosu",
     r: "Founder, Maison Ora",
   },
   {
-    q: "They moved faster than teams three times their size and shipped work our board keeps referencing. Rare combination.",
-    a: "Priya Ramanathan",
+    q: "He moved faster than teams three times his size and shipped work our board keeps referencing. Rare combination.",
+    a: "Adaeze Obi",
     r: "VP Product, Loom.OS",
   },
 ];
