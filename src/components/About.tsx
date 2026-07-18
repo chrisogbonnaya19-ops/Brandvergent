@@ -1,5 +1,5 @@
 import { Reveal } from "./Reveal";
-import textureImg from "@/assets/texture.jpg";
+import profileAsset from "@/assets/profile.png.asset.json";
 
 export function About() {
   return (
@@ -8,10 +8,10 @@ export function About() {
         <Reveal>
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-elegant">
             <img
-              src={textureImg}
-              alt="BrandVergent studio texture"
+              src={profileAsset.url}
+              alt="Ogbonnaya Onyekachi Chris"
               width={1600}
-              height={900}
+              height={2000}
               loading="lazy"
               className="h-full w-full object-cover"
             />
@@ -21,7 +21,7 @@ export function About() {
                 Craft is the strategy.
               </div>
               <div className="mt-2 text-sm text-white/70">
-                A studio built around obsession, restraint, and results.
+                Obsession, restraint, and results — from first sketch to shipped code.
               </div>
             </div>
           </div>
