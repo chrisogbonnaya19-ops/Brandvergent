@@ -54,7 +54,12 @@ export function Contact() {
                 </div>
               </div>
             </div>
-            <div className="rounded-3xl border border-border bg-card p-6">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=316+Murtala+Muhammed+Way"
+              target="_blank"
+              rel="noreferrer"
+              className="block rounded-3xl border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold/40 hover:shadow-soft"
+            >
               <div className="flex items-start gap-4">
                 <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-primary/5 text-primary">
                   <MapPin className="h-5 w-5" />
@@ -64,12 +69,10 @@ export function Contact() {
                     Location
                   </div>
                   <div className="mt-1 font-medium">316 Murtala Muhammed Way</div>
-                  <div className="text-sm text-muted-foreground">
-                    Available for remote & on-site work
-                  </div>
+                  <div className="text-sm text-gold">Open in Google Maps →</div>
                 </div>
               </div>
-            </div>
+            </a>
             <div className="rounded-3xl bg-primary p-6 text-primary-foreground shadow-elegant">
               <div className="font-display text-xl">Available for Q3 engagements</div>
               <p className="mt-2 text-sm text-primary-foreground/70">
