@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { X, ArrowUpRight } from "lucide-react";
+import { X, Award, Eye } from "lucide-react";
 import { Reveal } from "./Reveal";
 import certUiUx from "@/assets/cert-uiux.png.asset.json";
 import certFrontend from "@/assets/cert-frontend.png.asset.json";
