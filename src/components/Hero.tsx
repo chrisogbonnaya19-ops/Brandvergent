@@ -36,19 +36,20 @@ export function Hero() {
           </Reveal>
           <Reveal delay={300}>
             <div className="mt-9 flex flex-wrap items-center gap-3">
-              <a
+              <MagneticButton
                 href="#contact"
-                className="group inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3.5 text-sm font-medium text-primary-foreground shadow-elegant transition-all duration-300 hover:-translate-y-0.5 hover:shadow-gold"
+                className="rounded-full bg-primary px-6 py-3.5 text-sm font-medium text-primary-foreground shadow-elegant hover:shadow-gold"
               >
                 Start a project
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </a>
-              <a
+                <ArrowRight className="h-4 w-4" />
+              </MagneticButton>
+              <MagneticButton
                 href="#work"
-                className="inline-flex items-center gap-2 rounded-full border border-primary/15 bg-background px-6 py-3.5 text-sm font-medium text-foreground transition hover:border-primary/30 hover:bg-secondary"
+                className="rounded-full border border-primary/15 bg-background px-6 py-3.5 text-sm font-medium text-foreground hover:border-primary/30 hover:bg-secondary"
+                strength={0.2}
               >
                 View my work
-              </a>
+              </MagneticButton>
             </div>
           </Reveal>
           <Reveal delay={400}>
