@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { X, Award, Eye } from "lucide-react";
+import { X, ArrowUpRight } from "lucide-react";
 import { Reveal } from "./Reveal";
 import certUiUx from "@/assets/cert-uiux.png.asset.json";
 import certFrontend from "@/assets/cert-frontend.png.asset.json";
@@ -66,19 +66,13 @@ export function Certificates() {
                 onClick={() => setActive(i)}
                 className="group relative block w-full overflow-hidden rounded-3xl border border-border bg-card text-left shadow-soft transition-all duration-500 hover:-translate-y-1 hover:shadow-elegant"
               >
-                <div className="relative aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-primary/90 via-primary to-primary/80">
-                  <div className="absolute inset-0 opacity-30 mix-blend-overlay [background:radial-gradient(circle_at_30%_20%,white,transparent_55%)]" />
-                  <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-primary-foreground">
-                    <span className="grid h-14 w-14 place-items-center rounded-full bg-white/10 backdrop-blur ring-1 ring-white/20 transition-transform duration-500 group-hover:scale-110">
-                      <Award className="h-6 w-6 text-gold" />
-                    </span>
-                    <span className="text-[10px] font-medium uppercase tracking-[0.3em] text-white/70">
-                      Certified
-                    </span>
-                  </div>
-                  <div className="absolute inset-x-0 bottom-0 translate-y-full bg-black/40 px-4 py-3 text-center text-xs font-medium text-white backdrop-blur transition-transform duration-500 group-hover:translate-y-0">
-                    Click to view certificate
-                  </div>
+                <div className="aspect-[4/3] w-full overflow-hidden bg-secondary/50">
+                  <img
+                    src={c.src}
+                    alt={`${c.title} certificate`}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
                 </div>
                 <div className="flex items-start justify-between gap-4 p-6">
                   <div className="min-w-0">
@@ -88,7 +82,7 @@ export function Certificates() {
                     </div>
                   </div>
                   <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-primary/5 text-primary transition-all duration-300 group-hover:bg-gold group-hover:text-gold-foreground">
-                    <Eye className="h-4 w-4" />
+                    <ArrowUpRight className="h-4 w-4" />
                   </span>
                 </div>
               </button>
