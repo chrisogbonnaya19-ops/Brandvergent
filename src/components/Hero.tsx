@@ -1,6 +1,8 @@
 import { ArrowRight, Sparkles } from "lucide-react";
 import profileAsset from "@/assets/profile.png.asset.json";
 import { Reveal } from "./Reveal";
+import { CountUp } from "./CountUp";
+import { MagneticButton } from "./MagneticButton";
 
 export function Hero() {
   return (
