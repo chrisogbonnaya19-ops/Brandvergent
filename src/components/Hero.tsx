@@ -1,6 +1,8 @@
 import { ArrowRight, Sparkles } from "lucide-react";
 import profileAsset from "@/assets/profile.png.asset.json";
 import { Reveal } from "./Reveal";
+import { CountUp } from "./CountUp";
+import { MagneticButton } from "./MagneticButton";
 
 export function Hero() {
   return (
@@ -34,31 +36,32 @@ export function Hero() {
           </Reveal>
           <Reveal delay={300}>
             <div className="mt-9 flex flex-wrap items-center gap-3">
-              <a
+              <MagneticButton
                 href="#contact"
-                className="group inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3.5 text-sm font-medium text-primary-foreground shadow-elegant transition-all duration-300 hover:-translate-y-0.5 hover:shadow-gold"
+                className="rounded-full bg-primary px-6 py-3.5 text-sm font-medium text-primary-foreground shadow-elegant hover:shadow-gold"
               >
                 Start a project
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </a>
-              <a
+                <ArrowRight className="h-4 w-4" />
+              </MagneticButton>
+              <MagneticButton
                 href="#work"
-                className="inline-flex items-center gap-2 rounded-full border border-primary/15 bg-background px-6 py-3.5 text-sm font-medium text-foreground transition hover:border-primary/30 hover:bg-secondary"
+                className="rounded-full border border-primary/15 bg-background px-6 py-3.5 text-sm font-medium text-foreground hover:border-primary/30 hover:bg-secondary"
+                strength={0.2}
               >
                 View my work
-              </a>
+              </MagneticButton>
             </div>
           </Reveal>
           <Reveal delay={400}>
             <dl className="mt-14 grid grid-cols-3 gap-6 border-t border-border pt-8 sm:gap-10">
               {[
-                { k: "25+", v: "Case studies delivered" },
-                { k: "6", v: "Global clients" },
-                { k: "4y", v: "Craft in motion" },
+                { end: 25, suffix: "+", v: "Case studies delivered" },
+                { end: 6, suffix: "", v: "Global clients" },
+                { end: 4, suffix: "y", v: "Craft in motion" },
               ].map((s) => (
                 <div key={s.v} className="min-w-0">
                   <dt className="font-display text-3xl font-semibold text-gradient sm:text-4xl">
-                    {s.k}
+                    <CountUp end={s.end} suffix={s.suffix} />
                   </dt>
                   <dd className="mt-1 text-xs text-muted-foreground sm:text-sm">{s.v}</dd>
                 </div>
