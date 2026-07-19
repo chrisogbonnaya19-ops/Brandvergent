@@ -55,13 +55,13 @@ export function Hero() {
           <Reveal delay={400}>
             <dl className="mt-14 grid grid-cols-3 gap-6 border-t border-border pt-8 sm:gap-10">
               {[
-                { k: "25+", v: "Case studies delivered" },
-                { k: "6", v: "Global clients" },
-                { k: "4y", v: "Craft in motion" },
+                { end: 25, suffix: "+", v: "Case studies delivered" },
+                { end: 6, suffix: "", v: "Global clients" },
+                { end: 4, suffix: "y", v: "Craft in motion" },
               ].map((s) => (
                 <div key={s.v} className="min-w-0">
                   <dt className="font-display text-3xl font-semibold text-gradient sm:text-4xl">
-                    {s.k}
+                    <CountUp end={s.end} suffix={s.suffix} />
                   </dt>
                   <dd className="mt-1 text-xs text-muted-foreground sm:text-sm">{s.v}</dd>
                 </div>
