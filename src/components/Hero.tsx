@@ -128,7 +128,7 @@ export function Hero() {
       {/* scroll indicator */}
       <div className="mt-16 flex justify-center">
         <a href="#about" aria-label="Scroll" className="group inline-flex flex-col items-center gap-2 text-xs uppercase tracking-[0.3em] text-muted-foreground">
-          <MouseIcon className="h-5 w-5 animate-bounce" />
+          <Mouse className="h-5 w-5 animate-bounce" />
           Scroll
         </a>
       </div>
