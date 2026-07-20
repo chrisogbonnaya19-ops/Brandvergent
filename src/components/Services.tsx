@@ -5,32 +5,32 @@ const services = [
   {
     icon: Layers,
     title: "UI / UX Design",
-    desc: "Research-driven interfaces that feel effortless — wireframes, prototypes, and polished design systems.",
+    items: ["User Research", "Wireframing", "Prototyping", "Mobile App Design", "Web App Design"],
   },
   {
     icon: Palette,
     title: "Web Design",
-    desc: "Editorial, conversion-focused layouts crafted in Figma and translated pixel-perfect to code.",
+    items: ["Responsive Websites", "Landing Pages", "Corporate Websites", "E-commerce"],
   },
   {
     icon: Code2,
-    title: "Frontend Development",
-    desc: "Fast, accessible React & TypeScript builds with refined motion, responsiveness, and craft.",
+    title: "Front-End Development",
+    items: ["HTML5", "CSS3", "JavaScript", "React", "Tailwind CSS"],
   },
   {
     icon: Server,
-    title: "Backend Development",
-    desc: "APIs, databases, and auth architected for scale — Node, Postgres, and modern serverless stacks.",
+    title: "Back-End Development",
+    items: ["Node.js", "Express.js", "API Development", "Database Architecture", "Auth systems"],
   },
   {
     icon: Sparkles,
     title: "Branding",
-    desc: "Logos, visual systems, and brand guidelines that give companies a distinctive, lasting presence.",
+    items: ["Logo Design", "Brand Identity", "Visual Systems", "Guidelines"],
   },
   {
     icon: PenTool,
     title: "Graphic Design",
-    desc: "Print, social, and marketing collateral engineered to communicate clearly and look unmistakable.",
+    items: ["Social Media Design", "Marketing Materials", "Print", "Illustration"],
   },
 ];
 
@@ -40,12 +40,12 @@ export function Services() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <Reveal>
           <div className="max-w-2xl">
-            <span className="text-xs font-medium uppercase tracking-[0.25em] text-gold">
-              What I do
+            <span className="text-xs font-medium uppercase tracking-[0.25em] text-primary">
+              Services
             </span>
             <h2 className="mt-4 font-display text-4xl leading-tight tracking-tight sm:text-5xl">
               A full-stack studio of
-              <span className="text-gradient"> one.</span>
+              <span className="text-gradient-gold"> one.</span>
             </h2>
             <p className="mt-5 text-lg text-muted-foreground">
               Six disciplines, one point of convergence. From first sketch to shipped
@@ -54,22 +54,30 @@ export function Services() {
           </div>
         </Reveal>
 
-        <div className="mt-16 grid grid-cols-1 gap-px overflow-hidden rounded-3xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-16 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((s, i) => (
             <Reveal key={s.title} delay={i * 60}>
-              <article className="group relative h-full bg-card p-8 transition-all duration-500 hover:bg-primary hover:text-primary-foreground sm:p-10">
-                <div className="grid h-12 w-12 place-items-center rounded-2xl bg-primary/5 text-primary transition-all duration-500 group-hover:bg-gold group-hover:text-gold-foreground">
-                  <s.icon className="h-6 w-6" />
+              <article className="group relative h-full overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] p-8 backdrop-blur transition-all duration-500 hover:-translate-y-1 hover:border-primary/40 hover:bg-white/[0.06] hover:shadow-elegant">
+                <div className="absolute -right-16 -top-16 h-40 w-40 rounded-full bg-primary/20 opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-100" />
+                <div className="relative">
+                  <div className="grid h-12 w-12 place-items-center rounded-2xl bg-primary/10 text-primary transition-transform duration-500 group-hover:scale-110">
+                    <s.icon className="h-6 w-6" />
+                  </div>
+                  <h3 className="mt-6 font-display text-2xl font-semibold tracking-tight">
+                    {s.title}
+                  </h3>
+                  <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
+                    {s.items.map((it) => (
+                      <li key={it} className="flex items-start gap-2">
+                        <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-primary" />
+                        {it}
+                      </li>
+                    ))}
+                  </ul>
+                  <span className="absolute right-2 top-0 font-display text-xs text-muted-foreground/40">
+                    0{i + 1}
+                  </span>
                 </div>
-                <h3 className="mt-6 font-display text-2xl font-semibold tracking-tight">
-                  {s.title}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground transition-colors duration-500 group-hover:text-primary-foreground/80">
-                  {s.desc}
-                </p>
-                <span className="absolute right-6 top-6 font-display text-xs text-muted-foreground/40 group-hover:text-gold">
-                  0{i + 1}
-                </span>
               </article>
             </Reveal>
           ))}

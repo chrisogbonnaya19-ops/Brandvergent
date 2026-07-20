@@ -77,15 +77,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "BrandVergent — Premium Brand, Product & Growth Studio" },
+      { title: "Chris Ogbonnaya — Web Designer, UI/UX & Full-Stack Developer" },
       {
         name: "description",
         content:
-          "BrandVergent is a premium technology studio crafting distinctive brands, refined digital products, and marketing experiences for ambitious teams worldwide.",
+          "Chris Ogbonnaya is a Lagos-based Web Designer, UI/UX Designer, Graphic Designer and Full-Stack Developer crafting premium digital experiences for global clients.",
       },
-      { name: "author", content: "BrandVergent" },
-      { name: "theme-color", content: "#0A2540" },
-      { property: "og:site_name", content: "BrandVergent" },
+      { name: "author", content: "Chris Ogbonnaya" },
+      { name: "theme-color", content: "#0A0A0A" },
+      { property: "og:site_name", content: "Chris Ogbonnaya · BrandVergent" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -96,7 +96,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap",
       },
     ],
   }),
@@ -108,7 +108,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" className="dark">
       <head>
         <HeadContent />
       </head>
@@ -125,7 +125,6 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
     </QueryClientProvider>
   );

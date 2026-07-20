@@ -2,11 +2,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Toaster } from "sonner";
 import { Nav } from "@/components/Nav";
 import { Hero } from "@/components/Hero";
+import { About } from "@/components/About";
 import { Services } from "@/components/Services";
+import { Skills } from "@/components/Skills";
 import { Work } from "@/components/Work";
 import { Certificates } from "@/components/Certificates";
-import { Process } from "@/components/Process";
-import { About } from "@/components/About";
+import { WhyChooseMe } from "@/components/WhyChooseMe";
 import { Testimonials } from "@/components/Testimonials";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
@@ -15,17 +16,17 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "BrandVergent — Premium Brand, Product & Growth Studio" },
+      { title: "Chris Ogbonnaya — Web Designer, UI/UX & Full-Stack Developer" },
       {
         name: "description",
         content:
-          "BrandVergent is a premium technology studio crafting distinctive brands, refined digital products, and marketing experiences for ambitious teams worldwide.",
+          "Premium personal portfolio of Chris Ogbonnaya — Web Design, UI/UX, Graphic Design, Front-End & Back-End Development. Based in Lagos, working globally.",
       },
-      { property: "og:title", content: "BrandVergent — Premium Brand, Product & Growth Studio" },
+      { property: "og:title", content: "Chris Ogbonnaya — Premium Portfolio" },
       {
         property: "og:description",
         content:
-          "Where brand, product, and engineering converge. A senior studio building work that stands out and stands up over time.",
+          "I design beautiful digital experiences and build powerful web applications that help businesses grow.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/" },
@@ -41,16 +42,17 @@ function Index() {
       <Nav />
       <main>
         <Hero />
+        <About />
         <Services />
+        <Skills />
         <Work />
         <Certificates />
-        <Process />
-        <About />
+        <WhyChooseMe />
         <Testimonials />
         <Contact />
       </main>
       <Footer />
-      <Toaster position="bottom-right" richColors />
+      <Toaster position="bottom-right" theme="dark" richColors />
     </div>
   );
 }
