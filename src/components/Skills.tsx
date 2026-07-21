@@ -23,7 +23,6 @@ const groups: { title: string; items: { name: string; level: number }[] }[] = [
     items: [
       { name: "Node.js", level: 85 },
       { name: "Express.js", level: 82 },
-      { name: "MongoDB", level: 80 },
       { name: "MySQL", level: 78 },
     ],
   },
