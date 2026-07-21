@@ -1,5 +1,5 @@
 import { ArrowRight, Github, Instagram, Linkedin, MessageCircle, Mouse, Sparkles } from "lucide-react";
-import profileAsset from "@/assets/profile.png.asset.json";
+import profileAsset from "@/assets/profile.png";
 import { Reveal } from "./Reveal";
 
 export function Hero() {
