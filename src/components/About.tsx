@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Reveal } from "./Reveal";
-import profileAsset from "@/assets/profile.png.asset.json";
+import profileAsset from "@/assets/profile.png";
 
 function useCounter(target: number, suffix = "", start = false, duration = 1600) {
   const [val, setVal] = useState(0);
