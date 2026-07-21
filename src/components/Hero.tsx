@@ -1,5 +1,5 @@
 import { ArrowRight, Github, Instagram, Linkedin, MessageCircle, Mouse, Sparkles } from "lucide-react";
-import profileAsset from "@/assets/profile.png.asset.json";
+import profileAsset from "@/assets/profile.png";
 import { Reveal } from "./Reveal";
 
 export function Hero() {
@@ -92,7 +92,7 @@ export function Hero() {
             <div className="absolute inset-0 -rotate-3 rounded-[2.5rem] bg-primary/40 blur-2xl" />
             <div className="relative h-full w-full overflow-hidden rounded-[2rem] border border-white/10 shadow-elegant transition-transform duration-500 hover:[transform:rotateY(-6deg)_rotateX(4deg)]">
               <img
-                src={profileAsset.url}
+                src={profileAsset}
                 alt="Chris Ogbonnaya — portrait"
                 width={1600}
                 height={2000}

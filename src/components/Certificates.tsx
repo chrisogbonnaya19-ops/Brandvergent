@@ -1,28 +1,28 @@
 import { useEffect, useState } from "react";
 import { X, ArrowUpRight } from "lucide-react";
 import { Reveal } from "./Reveal";
-import certUiUx from "@/assets/cert-uiux.png.asset.json";
-import certFrontend from "@/assets/cert-frontend.png.asset.json";
-import certWebDesign from "@/assets/cert-webdesign.png.asset.json";
+import certUiUx from "@/assets/cert-uiux.png";
+import certFrontend from "@/assets/cert-frontend.png";
+import certWebDesign from "@/assets/cert-webdesign.png";
 
 const certificates = [
   {
     title: "UI / UX Design",
     issuer: "Flip to Tech · FCMB",
     duration: "6-week on-site training · 2025",
-    src: certUiUx.url,
+    src: certUiUx,
   },
   {
     title: "Software Development (Frontend)",
     issuer: "Flip to Tech · FCMB",
     duration: "12-week on-site training · 2025",
-    src: certFrontend.url,
+    src: certFrontend,
   },
   {
     title: "Web Design",
     issuer: "Flip to Tech · FCMB",
     duration: "6-week on-site training · 2025",
-    src: certWebDesign.url,
+    src: certWebDesign,
   },
 ];
 
