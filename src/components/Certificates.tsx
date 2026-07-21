@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import { X, ArrowUpRight } from "lucide-react";
 import { Reveal } from "./Reveal";
-import certUiUx from "@/assets/cert-uiux.png.asset.json";
-import certFrontend from "@/assets/cert-frontend.png.asset.json";
-import certWebDesign from "@/assets/cert-webdesign.png.asset.json";
+import certUiUx from "@/assets/cert-uiux.png";
+import certFrontend from "@/assets/cert-frontend.png";
+import certWebDesign from "@/assets/cert-webdesign.png";
 
 const certificates = [
   {
