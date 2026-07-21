@@ -48,8 +48,8 @@ export function Contact() {
 
             <div className="overflow-hidden rounded-3xl border border-white/10">
               <iframe
-                title="Location — Yaba, Lagos"
-                src="https://www.google.com/maps?q=316+Murtala+Muhammed+Way+Yaba+Lagos&output=embed"
+                title="Location — 316 Murtala Muhammed Way, Yaba, Lagos, Nigeria"
+                src="https://www.google.com/maps?q=316%20Murtala%20Muhammed%20Way%2C%20Yaba%2C%20Lagos%2C%20Nigeria&output=embed"
                 loading="lazy"
                 className="h-52 w-full grayscale-[0.4]"
                 referrerPolicy="no-referrer-when-downgrade"
