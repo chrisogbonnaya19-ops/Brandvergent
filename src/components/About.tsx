@@ -51,7 +51,7 @@ export function About() {
         <Reveal>
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-white/10 shadow-elegant">
             <img
-              src={profileAsset.url}
+              src={profileAsset}
               alt="Chris Ogbonnaya"
               width={1600}
               height={2000}
