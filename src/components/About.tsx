@@ -39,7 +39,7 @@ function Counter({ target, suffix, label }: { target: number; suffix?: string; l
 
 const timeline = [
   { y: "2022", t: "Started design journey", d: "First self-taught steps into UI and web design." },
-  { y: "2023", t: "Certified at Flip to Tech · FCMB", d: "Formal UI/UX, Web Design, and Frontend training." },
+  { y: "2025", t: "Certified at Flip to Tech · FCMB", d: "Formal UI/UX, Web Design, and Frontend training." },
   { y: "2024", t: "Full-stack expansion", d: "Added backend, APIs, and scalable architecture." },
   { y: "2026", t: "50+ shipped projects", d: "Serving founders and teams across three continents." },
 ];
