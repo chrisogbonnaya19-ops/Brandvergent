@@ -23,7 +23,7 @@ export function Footer() {
               & Back-End Developer based in Lagos, Nigeria.
             </p>
             <div className="mt-5 flex gap-2">
-              <IconLink href="https://wa.me/2348062840158" label="WhatsApp"><MessageCircle className="h-4 w-4" /></IconLink>
+              <IconLink href="https://wa.me/2347038507937" label="WhatsApp"><MessageCircle className="h-4 w-4" /></IconLink>
               <IconLink href="https://instagram.com/ogbonnaya_onyekachi_chris" label="Instagram"><Instagram className="h-4 w-4" /></IconLink>
               <IconLink href="https://www.linkedin.com/in/ogbonnaya-chris" label="LinkedIn"><Linkedin className="h-4 w-4" /></IconLink>
               <IconLink href="https://github.com" label="GitHub"><Github className="h-4 w-4" /></IconLink>
@@ -45,7 +45,7 @@ export function Footer() {
             <div className="text-xs font-semibold uppercase tracking-[0.2em] text-foreground">Contact</div>
             <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
               <li>316 Murtala Muhammed Way, Yaba, Lagos</li>
-              <li><a href="tel:+2348062840158" className="hover:text-foreground">+234 806 284 0158</a></li>
+              <li><a href="tel:+2347038507937" className="hover:text-foreground">+234 703 850 7937</a></li>
               <li><a href="mailto:chrisogbonnaya26@gmail.com" className="hover:text-foreground break-all">chrisogbonnaya26@gmail.com</a></li>
             </ul>
           </div>

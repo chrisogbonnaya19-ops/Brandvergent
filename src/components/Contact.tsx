@@ -40,7 +40,7 @@ export function Contact() {
 
         <div className="mt-16 grid grid-cols-1 gap-8 lg:grid-cols-[1fr_1.4fr]">
           <Reveal className="space-y-4">
-            <ContactCard icon={Phone} label="WhatsApp / Phone" value="+234 806 284 0158" href="https://wa.me/2348062840158" />
+            <ContactCard icon={Phone} label="WhatsApp / Phone" value="+234 703 850 7937" href="https://wa.me/2347038507937" />
             <ContactCard icon={Mail} label="Email" value="chrisogbonnaya26@gmail.com" href="mailto:chrisogbonnaya26@gmail.com" />
             <ContactCard icon={MapPin} label="Location" value="316 Murtala Muhammed Way, Yaba, Lagos, Nigeria" />
             <ContactCard icon={Instagram} label="Instagram" value="@ogbonnaya_onyekachi_chris" href="https://instagram.com/ogbonnaya_onyekachi_chris" />
@@ -121,7 +121,7 @@ export function Contact() {
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </button>
                 <a
-                  href="https://wa.me/2348062840158"
+                  href="https://wa.me/2347038507937"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-6 py-4 text-sm font-medium text-foreground transition hover:border-primary/40 hover:text-primary"
@@ -137,7 +137,7 @@ export function Contact() {
 
       {/* Floating WhatsApp button */}
       <a
-        href="https://wa.me/2348062840158"
+        href="https://wa.me/2347038507937"
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
