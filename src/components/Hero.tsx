@@ -55,7 +55,7 @@ export function Hero() {
           </Reveal>
           <Reveal delay={380}>
             <div className="mt-8 flex items-center gap-3 text-foreground/70">
-              <a aria-label="WhatsApp" href="https://wa.me/2348062840158" target="_blank" rel="noreferrer" className="grid h-10 w-10 place-items-center rounded-full border border-white/10 bg-white/5 transition hover:border-primary/60 hover:bg-primary/10 hover:text-primary">
+              <a aria-label="WhatsApp" href="https://wa.me/2347038507937" target="_blank" rel="noreferrer" className="grid h-10 w-10 place-items-center rounded-full border border-white/10 bg-white/5 transition hover:border-primary/60 hover:bg-primary/10 hover:text-primary">
                 <MessageCircle className="h-4 w-4" />
               </a>
               <a aria-label="Instagram" href="https://instagram.com/ogbonnaya_onyekachi_chris" target="_blank" rel="noreferrer" className="grid h-10 w-10 place-items-center rounded-full border border-white/10 bg-white/5 transition hover:border-primary/60 hover:bg-primary/10 hover:text-primary">
