@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Reveal } from "./Reveal";
-import profileAsset from "@/assets/profile.png.asset.json";
+import profileAsset from "@/assets/profile.png";
 
 function useCounter(target: number, suffix = "", start = false, duration = 1600) {
   const [val, setVal] = useState(0);
@@ -51,7 +51,7 @@ export function About() {
         <Reveal>
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-white/10 shadow-elegant">
             <img
-              src={profileAsset.url}
+              src={profileAsset}
               alt="Chris Ogbonnaya"
               width={1600}
               height={2000}
